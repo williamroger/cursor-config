@@ -1,0 +1,10 @@
+{
+    "workbench.iconTheme": "flow-deep",
+    "editor.fontFamily": "'JetBrains Mono', monospace",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 15,
+    "workbench.colorTheme": "Andromeda Night",
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2
+}
